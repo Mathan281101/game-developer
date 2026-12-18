@@ -1,18 +1,18 @@
 # Learning Progress
 
-**Current Lesson:** `notes/javascript/02-data-types.md`
+**Current Lesson:** `notes/typescript/01-type-annotations.md`
 
 ---
 
 ## Phase 0 — JavaScript Fundamentals
 - [x] `notes/javascript/01-variables.md` (2026-12-18 — Done)
-- [ ] `notes/javascript/02-data-types.md`
-- [ ] `notes/javascript/03-scope-hoisting.md`
-- [ ] `notes/javascript/04-objects-functions.md`
-- [ ] `notes/javascript/05-if-else-boundaries.md`
-- [ ] `notes/javascript/06-arrays-loops.md`
-- [ ] `notes/javascript/07-math-random-scoring.md`
-- [ ] `notes/javascript/08-game-loop-deltatime.md`
+- [x] `notes/javascript/02-data-types.md` (2026-12-18 — Done)
+- [x] `notes/javascript/03-scope-hoisting.md` (2026-12-18 — Done)
+- [x] `notes/javascript/04-objects-functions.md` (2026-12-18 — Done)
+- [x] `notes/javascript/05-if-else-boundaries.md` (2026-12-18 — Done)
+- [x] `notes/javascript/06-arrays-loops.md` (2026-12-18 — Done)
+- [x] `notes/javascript/07-math-random-scoring.md` (2026-12-18 — Done)
+- [x] `notes/javascript/08-game-loop-deltatime.md` (2026-12-18 — Done)
 
 ## Phase 1 — TypeScript
 - [ ] `notes/typescript/01-type-annotations.md`

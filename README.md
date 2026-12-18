@@ -1,6 +1,6 @@
 # Game Developer Learning Workspace
 
-Personal learning workspace for mastering JavaScript, TypeScript, OOPs, and step-by-step Vanilla JS 2D-to-3D web game development
+Personal learning workspace for mastering JavaScript, TypeScript, OOPs, and step-by-step Vanilla JS 2D-to-3D web/mobile game development across multiple genres: endless/loop games, story-driven games, racing games, and puzzle/platformer/action games.
 
 ## Folder Map
 
@@ -15,7 +15,10 @@ Personal learning workspace for mastering JavaScript, TypeScript, OOPs, and step
   - `rapier-physics/` — Phase 6: Rapier physics world, colliders, Three.js mesh sync
   - `animation-and-react-3d/` — Phase 7: GSAP, Lenis, Lottie, Vite, React, Tailwind, R3F, Framer Motion
 - `practice/` — Hands-on exercise files matching each `notes/` folder.
-- `projects/mattu-vandi-race/` — Progressive builds of the Mattu Vandi Race game across 4 phases.
+- `projects/` — Progressive game builds across genres:
+  - `endless-loop-game/` — Endless runner / dodge / high-score arcade builds
+  - `story-adventure-game/` — Chapters, NPC dialogues, choices, quests, inventory builds
+  - `mattu-vandi-race/` — Racing game builds across 4 phases
 - `progress.md` — Master checklist and current lesson pointer.
 - `daily-practice.md` — Daily practice log and mistake tracker.
 - `interview-preparation.md` — Growing Q&A bank from completed lessons.
