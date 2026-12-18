@@ -1,6 +1,6 @@
 # Game Developer Learning Workspace
 
-Personal learning workspace for mastering JavaScript, TypeScript, OOPs, and step-by-step Vanilla JS 2D-to-3D web game development — building toward the **Mattu Vandi Race** web/mobile game.
+Personal learning workspace for mastering JavaScript, TypeScript, OOPs, and step-by-step Vanilla JS 2D-to-3D web game development
 
 ## Folder Map
 
